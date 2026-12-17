@@ -3,7 +3,7 @@
 
 package:
   name: r-sched
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 237723fa266ac71b2fc6c6e8163e3be3a3fad1a21238486ff4c68fc6ca43d9d8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
